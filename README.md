@@ -33,7 +33,7 @@ notifications for important messages.
 
 1. Open Google Apps Script (script.google.com)
 2. Create a new project
-3. Copy Code.gs into the editor
+3. Copy [Code.gs](https://github.com/Aymo01/gmail-ai-automation/blob/main/Code.gs) into the editor
 4. Add your API keys in Script Properties:
    - CLAUDE_API_KEY
    - TELEGRAM_BOT_TOKEN
@@ -49,6 +49,16 @@ notifications for important messages.
 
 See .env.example for required configuration keys.
 Never commit real API keys to GitHub.
+
+## 🎯 How This Looks on Your CV
+
+```text
+Gmail AI Automation System | Google Apps Script · Claude API · Telegram
+- Built an AI email classification system processing daily Gmail inbox using Claude Haiku API
+- Automated email triage with real-time Telegram notifications for important messages
+- Zero manual intervention — fully trigger-based workflow
+- GitHub: https://github.com/Aymo01/gmail-ai-automation
+```
 
 ## 📄 License
 MIT
